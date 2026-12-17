@@ -30,7 +30,7 @@ django-mini-cms/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Avidei/django-mini-cms
+git clone https://github.com/favidei/django-mini-cms
 cd django-mini-cms
 ```
 
