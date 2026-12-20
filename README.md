@@ -2,6 +2,8 @@
 
 A lightweight Django mini-CMS for publishing posts with images and tags via the admin panel, complete with keyword search and an RSS feed.
 
+**Live demo:** https://django-mini-cms.onrender.com/
+
 ![MiniCMS Preview](docs/preview.png)
 
 ## Features
@@ -26,56 +28,74 @@ django-mini-cms/
 └── requirements.txt
 ```
 
-## Setup & Installation
+## Quick Start
 
 ### 1. Clone the repository
+
 ```bash
 git clone https://github.com/favidei/django-mini-cms
 cd django-mini-cms
 ```
 
 ### 2. Create and activate a virtual environment
+
 **macOS / Linux:**
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
 **Windows:**
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
 ### 3. Install dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
 ### 4. Apply database migrations
-Navigate into the `src` directory and run migrations to initialize the SQLite database:
+
+Run migrations from the `src` directory to initialize the SQLite database:
+
 ```bash
 cd src
 python manage.py migrate
 ```
 
 ### 5. Create an admin user
-Create a superuser account so you can log in and publish posts:
+
+Create a superuser so you can log in and publish posts:
+
 ```bash
 python manage.py createsuperuser
 ```
 
-## Running the Project
+### 6. Run the development server
 
-From inside the `src` directory, start the Django development server:
 ```bash
 python manage.py runserver
 ```
 
-Once running, open your browser and visit:
-- **Public Blog:** `http://127.0.0.1`
-- **Admin Panel:** `http://127.0.0.1/admin/`
+Then open your browser:
+
+| Page         | URL                            |
+|--------------|--------------------------------|
+| Public blog  | http://127.0.0.1:8000/         |
+| Admin panel  | http://127.0.0.1:8000/admin/   |
+
+## Usage
+
+1. Log in to the admin panel with the superuser account you created.
+2. Add a post, attach an image and tags, and publish it.
+3. The post appears on the public blog and becomes searchable by keyword.
+4. Subscribers receive updates through the RSS feed, and search engines can discover pages through the generated sitemap.
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
