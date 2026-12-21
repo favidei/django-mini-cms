@@ -6,8 +6,6 @@ A lightweight Django mini-CMS for publishing posts with images and tags via the 
 
 **Demo admin:** https://django-mini-cms.onrender.com/admin
 
-> The demo starts without articles. To see posts on the demo site, log in to the demo admin and add them yourself (see [Publishing a Post](#publishing-a-post)), then set their status to **Published**.
->
 > **Demo login:** `admin` / `admin`
 >
 > These credentials are for the public demo only. Never use a default password like this on a real deployment.
